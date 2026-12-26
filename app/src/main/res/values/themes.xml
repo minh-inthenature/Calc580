@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Calc580" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF101216</item>
+        <item name="android:statusBarColor">#FF101216</item>
+        <item name="android:navigationBarColor">#FF101216</item>
+    </style>
+</resources>
